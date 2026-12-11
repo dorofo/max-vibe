@@ -1,4 +1,6 @@
 <p align="center">
+ВНИМАНИЕ!!! Из-за ограничений MAX с 09.12.2026 наблюдаются проблемы с подключением! Скачивайте из официального Telegram-канала (ниже) фикс 4.1.3, если у вас не работает мод</p>
+<p align="center">
   <img src="https://raw.githubusercontent.com/dorofo/max-vibe-assets/main/ic_launcher_max_vibe.png" width="120" alt="MaxVibe Icon">
 </p>
 
